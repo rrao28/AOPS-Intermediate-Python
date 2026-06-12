@@ -27,7 +27,7 @@ print (l)
 import random
 rand_int = random.randint (0,100)
 print("I am thinking of a number of 0 to 100 inclusive. What do you think it is?")
-guess = int(input("Enter your guess"))
+guess = int(input("Enter your good guess"))
 count = 1
 while guess != rand_int:
     if guess < rand_int:
